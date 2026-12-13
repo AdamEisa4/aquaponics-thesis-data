@@ -1,0 +1,6 @@
+﻿date,pixels_per_cm,n_images_used,n_images_rejected,source_images,note
+0507,106.0,1,0,IMG_2339.jpeg,
+0707,108.125,1,1,IMG_2397.jpeg,
+2106,109.4,1,1,IMG_2096 2.jpeg,
+2306,112.71428571428571,1,1,IMG_2165.jpeg,
+2806,112.71428571428571,0,0,(borrowed from 2306),NO roots/scale/2806 FOLDER -- calibration copied from 2306 per user decision

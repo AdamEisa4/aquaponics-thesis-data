@@ -1,0 +1,8 @@
+﻿image_path,image_name,status,pixels_per_cm,minor_tick_spacing_px,minor_tick_cv,n_major_diffs_used,major_diff_cv,inferred_ticks_per_cm,date
+/Users/adameisa/Desktop/experiment2/roots/scale/0507/IMG_2339.jpeg,IMG_2339.jpeg,ok,106.0,21.482758620689655,0.033746061062004236,5.0,0.005966561622959206,5.0,0507
+/Users/adameisa/Desktop/experiment2/roots/scale/0707/IMG_2396.jpeg,IMG_2396.jpeg,rejected_known_unusable_blown_out,,,,,,,0707
+/Users/adameisa/Desktop/experiment2/roots/scale/0707/IMG_2397.jpeg,IMG_2397.jpeg,ok,108.125,22.388349514563107,0.05813192915329651,8.0,0.07781815388460772,5.0,0707
+/Users/adameisa/Desktop/experiment2/roots/scale/2106/IMG_2096 2.jpeg,IMG_2096 2.jpeg,ok,109.4,22.618181818181817,0.04617115910216842,10.0,0.020520972870789436,5.0,2106
+/Users/adameisa/Desktop/experiment2/roots/scale/2106/IMG_2120.jpeg,IMG_2120.jpeg,rejected_known_unusable_blown_out,,,,,,,2106
+/Users/adameisa/Desktop/experiment2/roots/scale/2306/IMG_2165.jpeg,IMG_2165.jpeg,ok,112.71428571428571,23.39252336448598,0.04479977970106316,7.0,0.01228816186924291,5.0,2306
+/Users/adameisa/Desktop/experiment2/roots/scale/2306/IMG_2166.jpeg,IMG_2166.jpeg,rejected_known_unusable_blown_out,,,,,,,2306
